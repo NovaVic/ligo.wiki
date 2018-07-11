@@ -1,4 +1,4 @@
-The following installation instructions are for general user assuming they are pulling docker images from dockerhub instead of building any images from source code.  
+The following installation instructions are for general users assuming they are pulling docker images from dockerhub instead of building any images from source code.  
 
 1) Make a directory like ligo_app by executing something like (depends on OS) the following:
 
