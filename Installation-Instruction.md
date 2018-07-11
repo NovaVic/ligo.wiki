@@ -1,7 +1,9 @@
-1) Make a directory like ligo_app
+1) Make a directory like ligo_app by executing something like (depends on OS) the following:
+
 mkdir ligo_app
 
 2) Go to the ligo_app directory
+
 cd  ligo_app
 
 3) git init
