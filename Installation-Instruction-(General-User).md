@@ -8,18 +8,20 @@ mkdir ligo_app
 
 cd  ligo_app
 
-3) git init
+3) git clone https://github.com/NovaVic/ligo.git
 
-4) git pull https://github.com/NovaVic/ligo.git
+Once the pull is completed go to step 4
 
-Once the pull is completed go to step 5
+4) cd ligo
 
 5) To spin up the containers (minimum four needed to run do the following from command prompt 
 
  docker-compose up 
 
-6) Wait for some time. Once on screen feedback regarding what/how the system is doing/no new progress information
-gets printed on that screen ... basically you see pin code and it seems like the system is stuck at that point go to #7.
+6) Once you see feedback like this on screen
+ 
+ <FIXME: add the image>
+ at that point go to #7.
 
 7) Open a browser and in the address bar type localhost:8002 and then load the page
 
