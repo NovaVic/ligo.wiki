@@ -2,36 +2,41 @@ The following installation instructions are for general users assuming they are 
 
 1) Make a directory like ligo_app by executing something like (depends on OS) the following:
 
-mkdir ligo_app
+md ligo_app
 
 2) Go to the ligo_app directory
 
 cd  ligo_app
 
-3) git clone https://github.com/NovaVic/ligo.git
+3) Open a browser and put the following in address bar:
+https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml 
 
-Once the pull is completed go to step 4
+And if press CTRL+s (on Windows) to save the file locally 
 
-4) cd ligo
+You would see an option to save file - instead of saving as text files select all files and save.
 
-5) To spin up the containers (minimum four needed to run do the following from command prompt 
+Now you have the docker-compose file locally.
+  
+
+4) To spin up the containers (minimum four needed to run do the following from command prompt 
 
  docker-compose up 
 
-6) Once you see feedback like this on screen
+5) Once you see feedback like this on screen (no more adding more update on screen)
  
  <FIXME: add the image>
- at that point go to #7.
+ at that point go to #6.
 
-7) Open a browser and in the address bar type localhost:8002 and then load the page
+6) Open a browser and in the address bar type localhost:8002 and then load the page
 
-8) Select "sign in" from top right hand side and use the automatically populated common user credential (baseuser/Pass12345678) to log into the system.
+7) Select "sign in" from top right hand side and use the automatically populated common user credential (baseuser/Pass12345678) to log into the system.
 
-9) Once you are done playing with the system and you want to stop the containers
+Please have a look at Ligo App user guide <Fixme: add wiki page> regarding how to use the app.
+
+8) Once you are done playing with the system and you want to stop the containers
 press control C twice on the command prompt.
 
-Next time if you want to run the app *with the state you were in previously* just do step #2, #5, #6, #7, #8 
+Next time if you want to run the app *with the state you were in previously* just do step #1, #2, #4, #5, #6, #7, #8. 
 
 
-There will be more instructions on how to start from a clean state (by removing containers as well as docker images).
-But that is not absolutely essential for basic installation.
+Trouble shooting guide: <Fix me> 
