@@ -1,6 +1,6 @@
 The following installation instructions are for general users assuming they are pulling docker images from dockerhub instead of building any images from source code.  
 1) Install docker-compose. 
-For windows user docker-compose comes with docker. So installing docker bring docker-compose.
+For windows user docker-compose comes with docker. So installing docker brings docker-compose on your system.
 To do so use the instructions for Windows CE for docker from this page: https://www.docker.com/community-edition
  
 
