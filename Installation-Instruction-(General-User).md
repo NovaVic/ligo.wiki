@@ -22,12 +22,11 @@ Now you have the docker-compose file locally.
 
  docker-compose up 
 
-5) Once you see feedback like this on screen (no more adding more update on screen)
- 
+5) Once you see feedback like this on screen (there is no more changes on screen/ system seems to be halted).
  <FIXME: add the image>
  at that point go to #6.
 
-6) Open a browser and in the address bar type localhost:8002 and then load the page
+6) Open a browser and in the address bar type localhost:8002 and then load the page.
 
 7) Select "sign in" from top right hand side and use the automatically populated common user credential (baseuser/Pass12345678) to log into the system.
 
