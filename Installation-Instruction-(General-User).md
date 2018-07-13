@@ -1,4 +1,4 @@
-The following installation instructions are for general users assuming they are pulling docker images from 
+The following installation instructions/steps are for cases when users are pulling docker images from 
 dockerhub instead of building any images from source code.
   
 1) Install docker-compose. 
