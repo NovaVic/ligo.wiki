@@ -20,19 +20,19 @@ permissions by group and other.
 6) Open a browser and put the following in address bar:
 https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml 
 
-And press CTRL+s (on Windows) to save the file locally 
+And press CTRL+S (on Windows) to save the file locally. 
 
 You would see an option to save file - instead of saving as text files select all files and save.
 Now you have the docker-compose file locally.
   
 
-7) To spin up the containers (minimum four needed to run do the following from command prompt.): 
+7) To spin up the containers (minimum four are needed to run do the following from command prompt.): 
 
  docker-compose up 
 
 8) Once you see feedback like this on screen (there is no more changes on screen/ system seems to be halted).
  <FIXME: add the image>
- at that point go to #6.
+ at that point go to #9.
 
 9) Open a browser like Edge/Firefox/Chrome and in the address bar type localhost:8002 and then load the page.
 
