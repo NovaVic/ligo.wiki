@@ -11,7 +11,7 @@ cd  ligo_app
 3) Open a browser and put the following in address bar:
 https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml 
 
-And if press CTRL+s (on Windows) to save the file locally 
+And press CTRL+s (on Windows) to save the file locally 
 
 You would see an option to save file - instead of saving as text files select all files and save.
 
