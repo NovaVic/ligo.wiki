@@ -3,44 +3,22 @@ dockerhub instead of building any images from source code.
   
 1) Install docker-compose - https://docs.docker.com/compose/install/
 
-2) Make a directory like ligo_app by executing something like (depends on OS) the following:
-md ligo_app
+2) Create a subdirectory named ligo_app .
 
-3) Go to the ligo_app directory:
-cd  ligo_app
+3) In this subdirectory create a subdirectory named files  . 
 
-4) Under this directory add directories files/media/datasets and files/media/linking with read and write 
-permissions by group and other (bit too flexible).
+4) In this subdirectory, create a subdirectory named linking  for project files and a subdirectory named datasets .
 
-5) Put the files that you want to de-duplicate and link under files/media/datasets. 
+5) Put the files that you want to de-duplicate and link in the  files/media/datasets subdirectory.
 
-6) Open a browser and put the following in address bar:
-https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml 
-
-And press CTRL+S (on Windows) to save the file locally. 
-
-You would see an option to save file - instead of saving as text files select all files and save.
-Now you have the docker-compose file locally.
+6) Use a browser to download this [docker-compose.yml](https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml)  and save the file into the directory ligo_app.
   
+7) To run the application, change to the ligo_app directory where you put the docker-compose.yml file and type the command docker-compose up.
 
-7) To spin up the containers (minimum four are needed to run do the following from command prompt.): 
+8) You will see some text scroll by in the window as the application starts up. Once it has finished scrolling 
+open a web browser like Edge/Firefox/Chrome and in the address bar type localhost:8002  and hit enter.
 
- docker-compose up 
+9) Select "sign in" from top right-hand-side and login with username:baseuser password:Pass12345678 .
 
-8) Once you see feedback like this on screen (there is no more changes on screen/ system seems to be halted).
 
- at that point go to #9.
-
-9) Open a browser like Edge/Firefox/Chrome and in the address bar type localhost:8002 and then load the page.
-
-10) Select "sign in" from top right hand side and use the automatically populated common user credential (baseuser/Pass12345678) to log into the system.
-
-The system is ready for your use and now you can use it for Linking and Deduplication.
-Use it to your heart's content.
-
-11) Once you are done playing with the system and you want to stop the containers.
-press control C twice on the command prompt.
-
-Next time if you want to run the app *with the state you were in previously* just do step #3, #4, #5, 
-#7, #8, #9, #10, #11. 
 
