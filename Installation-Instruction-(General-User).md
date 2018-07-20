@@ -3,13 +3,15 @@ dockerhub instead of building any images from source code.
   
 1) Install docker-compose - https://docs.docker.com/compose/install/
 
-2) Create a subdirectory named ligo_app .
+2) Create a subdirectory named ligo_app.
 
-3) In this subdirectory create a subdirectory named files  . 
+3) In this subdirectory create a subdirectory named files and within files directory create a subdirectory with 
+the name 'media'. 
 
-4) In this subdirectory, create a subdirectory named linking  for project files and a subdirectory named datasets .
+4) Under the ligo_app/files/media/ subdirectory, create a subdirectory named 'linking and another subdirectory 
+named 'datasets'.
 
-5) Put the files that you want to de-duplicate and link in the  files/media/datasets subdirectory.
+5) Put the files that you want to de-duplicate or link in the  files/media/datasets subdirectory.
 
 6) Use a browser to download this [docker-compose.yml](https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml)  and save the file into the directory ligo_app.
   
