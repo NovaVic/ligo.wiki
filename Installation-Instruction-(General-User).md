@@ -16,7 +16,7 @@ named 'datasets'.
 6) Add read and write permission for everyone to the ligo_app/files/ directory and corresponding subdirectories
 with an instruction like 
 
-chmod -R 766 ligo_app/files
+chmod -R 777 ligo_app/files
 
 7) Use a browser to download this [docker-compose.yml](https://raw.githubusercontent.com/NovaVic/ligo/master/docker-compose.yml)  and save the file into the directory ligo_app.
   
